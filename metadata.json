@@ -1,0 +1,6 @@
+{
+  "name": "YBF — Your Best Friend | Client Experience Platform",
+  "description": "India's premier founder community and client experience platform connecting 2,000+ entrepreneurs through high-trust events, membership circles, and business listings.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
